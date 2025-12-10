@@ -18,8 +18,8 @@ This is my enhanced portfolio website with dark mode, animations, and responsive
 - Font Awesome
 - Google Fonts
 
-## Live Demo
-[View Live Website](https://your-site.netlify.app)
+## 🚀Live Deployment
+**Live Website:**(https://portfolio-website-smoky-kappa-39.vercel.app/)
 
 ## Deployment
 This site is deployed on Netlify with automatic CI/CD from GitHub.
@@ -28,6 +28,10 @@ This site is deployed on Netlify with automatic CI/CD from GitHub.
 1. Clone repository
 2. Open `index.html` in browser
 3. Or use Live Server extension
+
+## Project Status
+✅ **Deployed & Live** - Last updated: $(10/12/2025)
+
 
 ## License
 MIT License
